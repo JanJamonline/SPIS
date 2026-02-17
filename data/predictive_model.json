@@ -1,0 +1,122 @@
+{
+    "global": {
+        "up_6h": 3.58,
+        "down_6h": 4.93,
+        "up_12h": 9.56,
+        "down_12h": 11.7
+    },
+    "conditional": {
+        "('LOW', 'SIDEWAYS', 'HIGH_VOL')": {
+            "count": 1797,
+            "up_6h": 3.95,
+            "down_6h": 8.35,
+            "up_12h": 9.96,
+            "down_12h": 17.2
+        },
+        "('LOW', 'SIDEWAYS', 'NORMAL_VOL')": {
+            "count": 1903,
+            "up_6h": 3.36,
+            "down_6h": 4.31,
+            "up_12h": 9.2,
+            "down_12h": 10.98
+        },
+        "('LOW', 'SIDEWAYS', 'LOW_VOL')": {
+            "count": 3402,
+            "up_6h": 3.15,
+            "down_6h": 3.15,
+            "up_12h": 8.44,
+            "down_12h": 9.2
+        },
+        "('LOW', 'UPTREND', 'HIGH_VOL')": {
+            "count": 1179,
+            "up_6h": 3.56,
+            "down_6h": 3.56,
+            "up_12h": 10.43,
+            "down_12h": 7.72
+        },
+        "('MEDIUM', 'UPTREND', 'HIGH_VOL')": {
+            "count": 422,
+            "up_6h": 6.64,
+            "down_6h": 4.5,
+            "up_12h": 11.37,
+            "down_12h": 12.56
+        },
+        "('MEDIUM', 'UPTREND', 'NORMAL_VOL')": {
+            "count": 572,
+            "up_6h": 2.27,
+            "down_6h": 2.8,
+            "up_12h": 8.39,
+            "down_12h": 6.29
+        },
+        "('LOW', 'UPTREND', 'NORMAL_VOL')": {
+            "count": 1146,
+            "up_6h": 2.53,
+            "down_6h": 2.71,
+            "up_12h": 7.24,
+            "down_12h": 6.81
+        },
+        "('LOW', 'DOWNTREND', 'HIGH_VOL')": {
+            "count": 1201,
+            "up_6h": 5.66,
+            "down_6h": 11.74,
+            "up_12h": 14.07,
+            "down_12h": 24.65
+        },
+        "('LOW', 'DOWNTREND', 'NORMAL_VOL')": {
+            "count": 1040,
+            "up_6h": 4.04,
+            "down_6h": 6.44,
+            "up_12h": 13.37,
+            "down_12h": 13.27
+        },
+        "('MEDIUM', 'DOWNTREND', 'NORMAL_VOL')": {
+            "count": 199,
+            "up_6h": 5.53,
+            "down_6h": 6.53,
+            "up_12h": 12.06,
+            "down_12h": 19.1
+        },
+        "('MEDIUM', 'DOWNTREND', 'LOW_VOL')": {
+            "count": 1312,
+            "up_6h": 1.83,
+            "down_6h": 6.1,
+            "up_12h": 5.18,
+            "down_12h": 12.96
+        },
+        "('MEDIUM', 'DOWNTREND', 'HIGH_VOL')": {
+            "count": 137,
+            "up_6h": 14.6,
+            "down_6h": 5.84,
+            "up_12h": 24.82,
+            "down_12h": 11.68
+        },
+        "('HIGH', 'UPTREND', 'LOW_VOL')": {
+            "count": 501,
+            "up_6h": 4.39,
+            "down_6h": 2.59,
+            "up_12h": 9.98,
+            "down_12h": 6.39
+        },
+        "('LOW', 'UPTREND', 'LOW_VOL')": {
+            "count": 691,
+            "up_6h": 2.89,
+            "down_6h": 2.6,
+            "up_12h": 11.29,
+            "down_12h": 7.24
+        },
+        "('HIGH', 'DOWNTREND', 'LOW_VOL')": {
+            "count": 439,
+            "up_6h": 2.96,
+            "down_6h": 4.56,
+            "up_12h": 6.83,
+            "down_12h": 13.44
+        },
+        "('MEDIUM', 'UPTREND', 'LOW_VOL')": {
+            "count": 1028,
+            "up_6h": 3.31,
+            "down_6h": 2.82,
+            "up_12h": 8.46,
+            "down_12h": 9.44
+        }
+    }
+}

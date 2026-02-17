@@ -1,17 +1,18 @@
 """
 SPIS Version Configuration
-This file defines the immutable system version.
 
-SPIS v1.0 is frozen.
-Any structural or governance changes require version increment.
+v1.1.1
+Signal Integrity Engine Upgrade (Phase 1)
+Frozen Production Build
 """
 
 MAJOR = 1
-MINOR = 0
-PATCH = 0
+MINOR = 1
+PATCH = 1
 
 VERSION = f"{MAJOR}.{MINOR}.{PATCH}"
 
+# FROZEN PRODUCTION BUILD
 FROZEN = True
 
 

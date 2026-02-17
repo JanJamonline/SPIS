@@ -1,12 +1,11 @@
 """
-SPIS v1.0 Main Entry Point
-
-Runs a demonstration of the full governance engine.
+SPIS v1.0 Main Entry Point (Governance + Risk Integrated)
 """
 
 from core.state_machine import StateMachine, SPISState
 from core.engine import SPISEngine
 from governance.signal_decay import Signal
+from execution.risk_engine import FixedRiskEngine
 
 
 def run_demo():
@@ -14,12 +13,14 @@ def run_demo():
 
     # Initialize state machine
     sm = StateMachine()
-
     sm.transition_to(SPISState.OBSERVE)
     sm.transition_to(SPISState.ENGAGE)
 
-    # Initialize engine
-    engine = SPISEngine(sm)
+    # Initialize risk engine
+    risk_engine = FixedRiskEngine(total_capital=10000)
+
+    # Initialize SPIS engine
+    engine = SPISEngine(sm, risk_engine)
 
     # Create sample signal
     signal = Signal(
